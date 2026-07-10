@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#EAF6FF;
+    color:#333;
+    line-height:1.6;
+}
+header{
+    background:#0056B3;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+header img{
+    border-radius:10px;
+}
+header h1{
+    margin-top:10px;
+    font-size:35px;
+}
+header hr{
+    display:none;
+}
+header div{
+    margin-top:15px;
+}
+header a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    margin:0 8px;
+}
+header a:hover{
+    color:yellow;
+}
+h2{
+    text-align:center;
+    color:#0056B3;
+    margin-top:25px;
+    margin-bottom:10px;
+    font-size:32px;
+}
+h3{
+    color:#0056B3;
+}
+h4{
+    text-align:center;
+    margin-bottom:20px;
+}
+form{
+    width:420px;
+    margin:20px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+textarea,
+select{
+
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #999;
+    border-radius:5px;
+    font-size:16px;
+}
+textarea{
+    resize:vertical;
+}
+input[type="submit"],
+button{
+
+    background:#0056B3;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+    margin-top:20px;
+}
+
+input[type="submit"]:hover,
+button:hover{
+
+    background:#003D80;
+}
+.about{
+
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+.about img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+.about p{
+
+    text-align:justify;
+    margin-bottom:15px;
+}
+.contact{
+
+    width:90%;
+    max-width:800px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+.contact p{
+    margin:12px 0;
+    font-size:18px;
+}
+footer{
+
+    background:#D9ECFF;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer a{
+
+    color:#0056B3;
+    text-decoration:none;
+    font-weight:bold;
+    margin:0 8px;
+}
+
+footer a:hover{
+    color:red;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+hr{
+
+    border:1px solid #ccc;
+}
+@media(max-width:768px){
+
+form,
+.about,
+.contact{
+
+    width:95%;
+}
+
+header h1{
+
+    font-size:28px;
+}
+header a{
+
+    display:block;
+    margin:8px;
+}
+
+}
